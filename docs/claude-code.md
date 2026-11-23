@@ -55,6 +55,11 @@ For a sandbox created without `sbxc` that mounts this repo, run `./claude/sandbo
 
 `claude/configure.sh` adds every `claude/mcp/<name>.json` as a user-scope server (`claude mcp add-json --scope user <name>`) unless `claude mcp get <name>` already finds it. Never put tokens in these files.
 
+| Server | What it does | Needs |
+|---|---|---|
+| `playwright` | Drives a browser (open pages, click, screenshot) | Node/npx (nvm) |
+| `markitdown` | Converts PDF, Word, Excel, HTML… to Markdown | uv (`uvx`) |
+
 The company GitLab server is gitignored (`claude/mcp/gitlab.json`) so its URL stays out of the repo. Create it by hand on each machine:
 
 ```json
