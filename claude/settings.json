@@ -54,7 +54,15 @@
       "Bash(sudo rm -rf /* *)",
       "Read(./build)",
       "Read(~/.claude/settings.json)",
-      "Read(**/.claude/settings.local.json)"
+      "Read(**/.claude/settings.local.json)",
+      "Bash(curl*)",
+      "Bash(wget *)",
+      "Bash(git push --force*)",
+      "Bash(git push *--force*)",
+      "Bash(terraform destroy*)",
+      "Bash(kubectl delete*)",
+      "Bash(ssh *)",
+      "Bash(scp *)"
     ],
     "ask": [
       "Bash(git push *)",
