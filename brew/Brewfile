@@ -172,6 +172,13 @@ brew "python"
 brew "uv"
 
 # =====================
+# Node
+# =====================
+# nvm - Node version manager https://github.com/nvm-sh/nvm; Node (and npx, used by
+# npx-based MCP servers in Claude Code) comes from `nvm install --lts`, not from brew
+brew "nvm"
+
+# =====================
 # AI
 # =====================
 
