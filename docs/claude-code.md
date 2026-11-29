@@ -43,6 +43,18 @@ An sbx sandbox is a Linux VM with its own `~/.claude`, so the Mac setup above is
 `claude/sandbox-init.sh` links the theme, status line, `CLAUDE.md` and the Python format hook, and merges a light part of `settings.json` (env, attribution, deny/ask rules, theme, status line, format hook) into the sandbox's own settings. It leaves out allow rules, the Claude sandbox, the macOS sound hooks and MCP servers.
 For a sandbox created without `sbxc` that mounts this repo, run `./claude/sandbox-init.sh` in it once, then restart `claude`.
 
+### Network in an sbx sandbox
+
+The sbx proxy blocks outgoing traffic by default; a blocked request gets HTTP 403 with the reason in the body. When it says `Approval required for <host>`, approve it on the Mac while the sandbox keeps running:
+
+```bash
+sbx policy approval ls                                        # pending requests and their ids
+sbx policy approval inspect <approval-id>                     # host, sandbox and the options
+sbx policy approval respond <approval-id> --option <option-id>
+```
+
+`sbx policy ls` shows the active rules, `sbx policy log` the recent connections and why they were blocked.
+
 ## Hooks
 
 | When | What happens |
