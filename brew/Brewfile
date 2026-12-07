@@ -131,6 +131,10 @@ brew "shellcheck"
 # File archiver https://7-zip.org/
 brew "sevenzip"
 
+# QPDF - combine, split, rotate and repair PDF files https://qpdf.sourceforge.io
+# qpdf --empty --pages a.pdf b.pdf -- combined.pdf
+brew "qpdf"
+
 # Terminal bandwidth utilization tool https://github.com/imsnif/bandwhich
 brew "bandwhich"
 

@@ -27,6 +27,7 @@ Not from Homebrew: oh-my-zsh, powerlevel10k, the zsh plugins, tpm, and `vendor/`
 | `tmux` | Terminal multiplexer ([tmux.md](tmux.md)) |
 | `shellcheck` | Lint shell scripts |
 | `sevenzip` | 7z archives |
+| `qpdf` | Combine PDFs: `qpdf --empty --pages a.pdf b.pdf -- combined.pdf` |
 | `croc` | Send files to another computer: `croc send file.zip` |
 | `repomix` | Pack a repo into one file for an AI |
 | `mole` | Clean up and optimize the Mac |
