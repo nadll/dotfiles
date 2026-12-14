@@ -11,6 +11,8 @@ if [ -f "$HOME/.ssh/config" ] && [ ! -L "$HOME/.ssh/config" ] && [ ! -e "$HOME/.
   run mv "$HOME/.ssh/config" "$HOME/.ssh/config.local"
 fi
 link "$DOTFILES/ssh/config" "$HOME/.ssh/config"
+# zsh: ssh/scp/rsync Tab completion offers only the Host names from ~/.ssh/config(.local)
+link "$DOTFILES/ssh/ssh-completion.rc.sh" "$SHELLRCDIR/"
 # ssh rejects a config that others can write to (it checks the repo file behind the link)
 run chmod 600 "$DOTFILES/ssh/config"
 if [ -f "$HOME/.ssh/config.local" ]; then
