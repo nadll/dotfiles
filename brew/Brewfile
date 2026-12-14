@@ -251,6 +251,9 @@ cask "signal"
 # Thunderbird email client https://www.thunderbird.net
 cask "thunderbird"
 
+# Tuta Mail: encrypted email client for Tuta (formerly Tutanota) accounts https://tuta.com
+cask "tuta-mail"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 

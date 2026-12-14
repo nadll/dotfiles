@@ -68,6 +68,7 @@ Not in the Brewfile.
 | Telegram | Messenger |
 | Signal | Messenger, end-to-end encrypted |
 | Thunderbird | Email client |
+| Tuta Mail | Encrypted email (Tuta accounts) |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |
