@@ -273,6 +273,10 @@ cask "portfolioperformance"
 # Mullvad Browser: privacy browser (Tor Browser based, without the Tor network) https://mullvad.net/browser
 cask "mullvad-browser"
 
+# LuLu: outgoing firewall, asks before an app connects out https://objective-see.org/products/lulu.html
+# first start: allow its system extension and network filter in System Settings
+cask "lulu"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
