@@ -267,6 +267,9 @@ cask "protonvpn"
 # Proton Drive: encrypted cloud storage, syncs a folder https://proton.me/drive
 cask "proton-drive"
 
+# Portfolio Performance: track investments, returns and dividends https://www.portfolio-performance.info
+cask "portfolioperformance"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 

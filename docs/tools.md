@@ -73,6 +73,7 @@ Not in the Brewfile.
 | Raspberry Pi Imager | Write an OS image to an SD card or USB drive |
 | Proton VPN | VPN client (Proton account) |
 | Proton Drive | Encrypted cloud storage, folder sync (Proton account) |
+| Portfolio Performance | Track investments, returns and dividends |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |
