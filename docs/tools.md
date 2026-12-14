@@ -82,6 +82,7 @@ Not in the Brewfile.
 | Cryptomator | Encrypted vaults inside a cloud folder |
 | CleanShot X | Screenshots, screen recordings, annotations (paid license) |
 | balenaEtcher | Write `.iso` / `.img` files to USB drives and SD cards |
+| Yubico Authenticator | 2FA codes stored on a YubiKey, YubiKey settings |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |

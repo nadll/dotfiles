@@ -296,6 +296,9 @@ cask "cleanshot"
 # balenaEtcher: write .iso / .img files to USB drives and SD cards https://etcher.balena.io
 cask "etcher"
 
+# Yubico Authenticator: 2FA codes (TOTP) stored on a YubiKey, plus YubiKey settings https://www.yubico.com/products/yubico-authenticator/
+cask "yubico-authenticator"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
