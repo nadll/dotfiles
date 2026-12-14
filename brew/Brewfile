@@ -286,6 +286,9 @@ cask "hyperbackupexplorer"
 # Cryptomator: encrypted vaults inside a cloud folder (iCloud, Proton Drive, ...) https://cryptomator.org
 cask "cryptomator"
 
+# CleanShot X: screenshots, screen recordings, annotations, scrolling capture (paid license) https://cleanshot.com
+cask "cleanshot"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
