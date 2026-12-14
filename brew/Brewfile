@@ -242,6 +242,9 @@ cask "keepassxc"
 # Firefox web browser https://www.firefox.com
 cask "firefox"
 
+# Telegram messenger https://telegram.org
+cask "telegram"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
