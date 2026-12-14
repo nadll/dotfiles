@@ -280,6 +280,9 @@ cask "lulu"
 # Ledger Wallet (formerly Ledger Live): app for Ledger hardware crypto wallets https://www.ledger.com/ledger-wallet
 cask "ledger-wallet"
 
+# Synology Hyper Backup Explorer: browse and restore Hyper Backup files without a NAS https://www.synology.com
+cask "hyperbackupexplorer"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 

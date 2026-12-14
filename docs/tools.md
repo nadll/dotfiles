@@ -77,6 +77,7 @@ Not in the Brewfile.
 | Mullvad Browser | Privacy browser (Tor Browser based, without the Tor network) |
 | LuLu | Outgoing firewall: asks before an app connects out |
 | Ledger Wallet | App for Ledger hardware crypto wallets (formerly Ledger Live) |
+| Hyper Backup Explorer | Browse and restore Synology Hyper Backup files without the NAS |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |
