@@ -76,6 +76,7 @@ Not in the Brewfile.
 | Portfolio Performance | Track investments, returns and dividends |
 | Mullvad Browser | Privacy browser (Tor Browser based, without the Tor network) |
 | LuLu | Outgoing firewall: asks before an app connects out |
+| Ledger Wallet | App for Ledger hardware crypto wallets (formerly Ledger Live) |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |

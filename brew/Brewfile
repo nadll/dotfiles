@@ -277,6 +277,9 @@ cask "mullvad-browser"
 # first start: allow its system extension and network filter in System Settings
 cask "lulu"
 
+# Ledger Wallet (formerly Ledger Live): app for Ledger hardware crypto wallets https://www.ledger.com/ledger-wallet
+cask "ledger-wallet"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
