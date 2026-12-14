@@ -74,6 +74,7 @@ Not in the Brewfile.
 | Proton VPN | VPN client (Proton account) |
 | Proton Drive | Encrypted cloud storage, folder sync (Proton account) |
 | Portfolio Performance | Track investments, returns and dividends |
+| Mullvad Browser | Privacy browser (Tor Browser based, without the Tor network) |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |
