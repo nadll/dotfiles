@@ -71,6 +71,7 @@ Not in the Brewfile.
 | Tuta Mail | Encrypted email (Tuta accounts) |
 | VeraCrypt | Encrypted containers and disks (needs macFUSE) |
 | Raspberry Pi Imager | Write an OS image to an SD card or USB drive |
+| Proton VPN | VPN client (Proton account) |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |
