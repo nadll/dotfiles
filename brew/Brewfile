@@ -270,6 +270,9 @@ cask "raspberry-pi-imager"
 # Proton VPN client https://protonvpn.com
 cask "protonvpn"
 
+# OpenVPN Connect: VPN app for .ovpn profiles (the command-line client is brew "openvpn") https://openvpn.net/client/
+cask "openvpn-connect"
+
 # Proton Drive: encrypted cloud storage, syncs a folder https://proton.me/drive
 cask "proton-drive"
 

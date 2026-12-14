@@ -73,6 +73,7 @@ Not in the Brewfile.
 | VeraCrypt | Encrypted containers and disks (FUSE-T build, no kernel extension) |
 | Raspberry Pi Imager | Write an OS image to an SD card or USB drive |
 | Proton VPN | VPN client (Proton account) |
+| OpenVPN Connect | VPN app for `.ovpn` profiles (command line: `openvpn`) |
 | Proton Drive | Encrypted cloud storage, folder sync (Proton account) |
 | Portfolio Performance | Track investments, returns and dividends |
 | Mullvad Browser | Privacy browser (Tor Browser based, without the Tor network) |
