@@ -23,6 +23,7 @@ Not from Homebrew: oh-my-zsh, powerlevel10k, the zsh plugins, tpm, and `vendor/`
 | `fastfetch` | System information summary next to a logo |
 | `ncdu`, `dust` | Disk usage, interactive / as a tree |
 | `bandwhich` | Bandwidth per process |
+| `openvpn` | VPN client: `sudo openvpn --config client.ovpn` |
 | `nnn` | Terminal file manager |
 | `tmux` | Terminal multiplexer ([tmux.md](tmux.md)) |
 | `shellcheck` | Lint shell scripts |

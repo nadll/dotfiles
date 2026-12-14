@@ -138,6 +138,10 @@ brew "qpdf"
 # Terminal bandwidth utilization tool https://github.com/imsnif/bandwhich
 brew "bandwhich"
 
+# OpenVPN client - connect to a VPN from a .ovpn file https://openvpn.net/community/
+# sudo openvpn --config client.ovpn (needs sudo to create the tunnel)
+brew "openvpn"
+
 # Terminal multiplexer, configured by tmux/
 brew "tmux"
 
