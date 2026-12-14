@@ -245,6 +245,9 @@ cask "firefox"
 # Telegram messenger https://telegram.org
 cask "telegram"
 
+# Signal messenger, end-to-end encrypted https://signal.org
+cask "signal"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 

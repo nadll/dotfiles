@@ -66,6 +66,7 @@ Not in the Brewfile.
 | KeePassXC | Offline password manager (KeePass `.kdbx` databases) |
 | Firefox | Web browser |
 | Telegram | Messenger |
+| Signal | Messenger, end-to-end encrypted |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |
