@@ -56,6 +56,18 @@
     # Removes a file from the index
     unstage = reset HEAD --
 
+    # Stop / resume tracking local edits to a tracked file (e.g. a config you change only on this machine); assumed lists them
+    assume = update-index --assume-unchanged
+    unassume = update-index --no-assume-unchanged
+    assumed = "!git ls-files -v | grep ^h | cut -c 3-"
+
+    # In a merge conflict: take our / their version of the given files and stage them
+    ours = "!f() { git checkout --ours \"$@\" && git add \"$@\"; }; f"
+    theirs = "!f() { git checkout --theirs \"$@\" && git add \"$@\"; }; f"
+
+    # Save the current changes as a stash entry and keep working with them
+    snapshot = "!git stash push -m \"snapshot: $(date)\" && git stash apply \"stash@{0}\""
+
 	# View abbreviated SHA, description, and history graph of the latest 20 commits
 	# duplicate, overridden by the later l (log --pretty=custom):
 	# l = log --pretty=oneline -n 20 --graph --abbrev-commit
