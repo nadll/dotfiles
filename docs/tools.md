@@ -70,7 +70,7 @@ Not in the Brewfile.
 | Signal | Messenger, end-to-end encrypted |
 | Thunderbird | Email client |
 | Tuta Mail | Encrypted email (Tuta accounts) |
-| VeraCrypt | Encrypted containers and disks (needs macFUSE) |
+| VeraCrypt | Encrypted containers and disks (FUSE-T build, no kernel extension) |
 | Raspberry Pi Imager | Write an OS image to an SD card or USB drive |
 | Proton VPN | VPN client (Proton account) |
 | Proton Drive | Encrypted cloud storage, folder sync (Proton account) |

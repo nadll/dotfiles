@@ -259,8 +259,10 @@ cask "thunderbird"
 cask "tuta-mail"
 
 # VeraCrypt: encrypted containers and disks https://veracrypt.io
-# needs macFUSE (installed with it), which on Apple silicon must be allowed once in Recovery
-cask "veracrypt"
+# FUSE-T build: no kernel extension, so no Reduced Security in Recovery
+cask "veracrypt-fuse-t"
+# macFUSE build: needs a kernel extension, which on Apple silicon must be allowed once in Recovery
+#cask "veracrypt"
 
 # Raspberry Pi Imager: write an OS image to an SD card or USB drive https://www.raspberrypi.com/software/
 cask "raspberry-pi-imager"
