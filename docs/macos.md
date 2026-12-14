@@ -34,7 +34,7 @@ More macOS commands (`afk`, `stayawake`, `hidedesktop`, `spotoff`, ...) are in [
 | `macos/security-check.sh` | Shows FileVault, SIP, Gatekeeper, firewall, stealth mode, Remote Login, updates, ... as ✓ / ✗ / ?. Read-only, no sudo |
 | `macos/preferences-diff.sh` | Lists which settings in `preferences.sh` differ from this Mac. Read-only |
 | `macos/preferences.sh` | Applies the settings below. Runs only with `./install.sh --macos`, after a y/N prompt; no sudo lines are active |
-| [`macos/README.md`](../macos/README.md) | Manual sudo steps: firewall, stealth mode, `umask 077` |
+| [`macos/README.md`](https://github.com/nadll/dotfiles/blob/master/macos/README.md) | Manual sudo steps: firewall, stealth mode, `umask 077` |
 
 ## What `preferences.sh` sets
 
