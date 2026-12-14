@@ -258,6 +258,9 @@ cask "tuta-mail"
 # needs macFUSE (installed with it), which on Apple silicon must be allowed once in Recovery
 cask "veracrypt"
 
+# Raspberry Pi Imager: write an OS image to an SD card or USB drive https://www.raspberrypi.com/software/
+cask "raspberry-pi-imager"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
