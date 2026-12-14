@@ -69,6 +69,7 @@ Not in the Brewfile.
 | Signal | Messenger, end-to-end encrypted |
 | Thunderbird | Email client |
 | Tuta Mail | Encrypted email (Tuta accounts) |
+| VeraCrypt | Encrypted containers and disks (needs macFUSE) |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |

@@ -254,6 +254,10 @@ cask "thunderbird"
 # Tuta Mail: encrypted email client for Tuta (formerly Tutanota) accounts https://tuta.com
 cask "tuta-mail"
 
+# VeraCrypt: encrypted containers and disks https://veracrypt.io
+# needs macFUSE (installed with it), which on Apple silicon must be allowed once in Recovery
+cask "veracrypt"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
