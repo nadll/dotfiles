@@ -264,6 +264,9 @@ cask "raspberry-pi-imager"
 # Proton VPN client https://protonvpn.com
 cask "protonvpn"
 
+# Proton Drive: encrypted cloud storage, syncs a folder https://proton.me/drive
+cask "proton-drive"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
