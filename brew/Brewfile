@@ -248,6 +248,9 @@ cask "telegram"
 # Signal messenger, end-to-end encrypted https://signal.org
 cask "signal"
 
+# Thunderbird email client https://www.thunderbird.net
+cask "thunderbird"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
