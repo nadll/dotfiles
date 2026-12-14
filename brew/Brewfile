@@ -142,6 +142,10 @@ brew "bandwhich"
 # sudo openvpn --config client.ovpn (needs sudo to create the tunnel)
 brew "openvpn"
 
+# TigerVNC: VNC viewer (remote desktop of another machine) https://tigervnc.org
+# vncviewer host:display, e.g. vncviewer 192.168.1.10:1
+brew "tiger-vnc"
+
 # Terminal multiplexer, configured by tmux/
 brew "tmux"
 
