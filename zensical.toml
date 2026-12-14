@@ -1,0 +1,8 @@
+# Docs site: builds docs/ into site/ with Zensical, published to GitHub Pages by .github/workflows/docs.yml
+# Preview locally: uvx --from zensical==0.0.72 zensical serve --open
+[project]
+site_name = "nadll/dotfiles"
+site_url = "https://nadll.github.io/dotfiles/"
+docs_dir = "docs"
+site_dir = "site"
+repo_url = "https://github.com/nadll/dotfiles"
