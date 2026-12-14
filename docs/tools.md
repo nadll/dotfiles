@@ -80,6 +80,7 @@ Not in the Brewfile.
 | Hyper Backup Explorer | Browse and restore Synology Hyper Backup files without the NAS |
 | Cryptomator | Encrypted vaults inside a cloud folder |
 | CleanShot X | Screenshots, screen recordings, annotations (paid license) |
+| balenaEtcher | Write `.iso` / `.img` files to USB drives and SD cards |
 | Vorssaint | Menu bar utilities |
 | sbx | Docker Sandboxes for coding agents |
 | Fonts | MesloLGS Nerd Font, Droid Sans Mono (Powerline and Nerd Font) |

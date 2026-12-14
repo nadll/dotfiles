@@ -289,6 +289,9 @@ cask "cryptomator"
 # CleanShot X: screenshots, screen recordings, annotations, scrolling capture (paid license) https://cleanshot.com
 cask "cleanshot"
 
+# balenaEtcher: write .iso / .img files to USB drives and SD cards https://etcher.balena.io
+cask "etcher"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
