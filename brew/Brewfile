@@ -140,7 +140,7 @@ brew "bandwhich"
 
 # OpenVPN client - connect to a VPN from a .ovpn file https://openvpn.net/community/
 # sudo openvpn --config client.ovpn (needs sudo to create the tunnel)
-brew "openvpn"
+#brew "openvpn"   # off: OpenVPN Connect (cask openvpn-connect) is used instead
 
 # TigerVNC: VNC viewer (remote desktop of another machine) https://tigervnc.org
 # vncviewer host:display, e.g. vncviewer 192.168.1.10:1
@@ -270,7 +270,7 @@ cask "raspberry-pi-imager"
 # Proton VPN client https://protonvpn.com
 cask "protonvpn"
 
-# OpenVPN Connect: VPN app for .ovpn profiles (the command-line client is brew "openvpn") https://openvpn.net/client/
+# OpenVPN Connect: VPN app for .ovpn profiles https://openvpn.net/client/
 cask "openvpn-connect"
 
 # Proton Drive: encrypted cloud storage, syncs a folder https://proton.me/drive

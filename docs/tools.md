@@ -23,7 +23,6 @@ Not from Homebrew: oh-my-zsh, powerlevel10k, the zsh plugins, tpm, and `vendor/`
 | `fastfetch` | System information summary next to a logo |
 | `ncdu`, `dust` | Disk usage, interactive / as a tree |
 | `bandwhich` | Bandwidth per process |
-| `openvpn` | VPN client: `sudo openvpn --config client.ovpn` |
 | `tiger-vnc` | VNC remote desktop viewer: `vncviewer host:1` |
 | `nnn` | Terminal file manager |
 | `tmux` | Terminal multiplexer ([tmux.md](tmux.md)) |
@@ -73,7 +72,7 @@ Not in the Brewfile.
 | VeraCrypt | Encrypted containers and disks (FUSE-T build, no kernel extension) |
 | Raspberry Pi Imager | Write an OS image to an SD card or USB drive |
 | Proton VPN | VPN client (Proton account) |
-| OpenVPN Connect | VPN app for `.ovpn` profiles (command line: `openvpn`) |
+| OpenVPN Connect | VPN app for `.ovpn` profiles |
 | Proton Drive | Encrypted cloud storage, folder sync (Proton account) |
 | Portfolio Performance | Track investments, returns and dividends |
 | Mullvad Browser | Privacy browser (Tor Browser based, without the Tor network) |
