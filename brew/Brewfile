@@ -283,6 +283,9 @@ cask "ledger-wallet"
 # Synology Hyper Backup Explorer: browse and restore Hyper Backup files without a NAS https://www.synology.com
 cask "hyperbackupexplorer"
 
+# Cryptomator: encrypted vaults inside a cloud folder (iCloud, Proton Drive, ...) https://cryptomator.org
+cask "cryptomator"
+
 # Docker Sandboxes: run coding agents in isolated sandboxes
 cask "docker/tap/sbx", trusted: true
 
