@@ -8,7 +8,7 @@ site_dir = "site"
 repo_url = "https://github.com/nadll/dotfiles"
 extra_css = ["stylesheets/mocha.css"]
 nav = [
-  { Home = "README.md" },
+  { Home = ["index.md", { Overview = "overview.md" }] },
   { Shell = [{ zsh = "zsh.md" }, { "Aliases & functions" = "shell.md" }] },
   { Git = "git.md" },
   { Terminal = [{ iTerm2 = "iterm2.md" }, { tmux = "tmux.md" }] },

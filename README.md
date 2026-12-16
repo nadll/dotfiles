@@ -17,7 +17,7 @@ My macOS setup: zsh with oh-my-zsh and powerlevel10k, Homebrew, git, fzf, tmux a
 - [Claude Code settings](claude/)
 - [macOS preferences](macos/) and a read-only security check
 
-Key bindings, aliases and tools are listed in [docs/](docs/README.md).
+Key bindings, aliases and tools are listed in [docs/](docs/overview.md), and as a site at <https://nadll.github.io/dotfiles/>.
 
 ## Installation
 
