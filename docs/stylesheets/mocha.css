@@ -1,0 +1,68 @@
+/* Catppuccin Mocha for Zensical. Change only --project-accent per project. */
+/* Adapted from https://github.com/fnayou/dotfiles (macchiato.css), Copyright (c) 2026 Aymen Fnayou, MIT License (see LICENSE). */
+[data-md-color-scheme="mocha"] {
+  --project-accent: #cba6f7;
+  --project-accent-soft: rgba(203, 166, 247, 0.12);
+
+  color-scheme: dark;
+
+  --md-default-fg-color: #cdd6f4;
+  --md-default-fg-color--light: #bac2de;
+  --md-default-fg-color--lighter: #a6adc8;
+  --md-default-fg-color--lightest: #6c7086;
+  --md-default-bg-color: #1e1e2e;
+  --md-default-bg-color--light: #1e1e2e;
+  --md-default-bg-color--lighter: #181825;
+  --md-default-bg-color--lightest: #11111b;
+  --md-typeset-color: #cdd6f4;
+  --md-typeset-a-color: var(--project-accent);
+
+  --md-code-fg-color: #cdd6f4;
+  --md-code-bg-color: #181825;
+  --md-code-bg-color--light: #181825;
+  --md-code-bg-color--lighter: #11111b;
+  --md-code-hl-color: var(--project-accent);
+  --md-code-hl-color--light: var(--project-accent-soft);
+  --md-code-hl-comment-color: #9399b2;
+  --md-code-hl-constant-color: #fab387;
+  --md-code-hl-function-color: #89b4fa;
+  --md-code-hl-keyword-color: #cba6f7;
+  --md-code-hl-name-color: #cdd6f4;
+  --md-code-hl-number-color: #fab387;
+  --md-code-hl-operator-color: var(--project-accent);
+  --md-code-hl-punctuation-color: #bac2de;
+  --md-code-hl-string-color: #a6e3a1;
+  --md-code-hl-variable-color: #eba0ac;
+
+  --md-primary-fg-color: var(--project-accent);
+  --md-primary-bg-color: #1e1e2e;
+  --md-primary-bg-color--light: #1e1e2e;
+  --md-accent-fg-color: var(--project-accent);
+  --md-accent-bg-color: #1e1e2e;
+  --md-accent-bg-color--light: #1e1e2e;
+  --md-accent-fg-color--transparent: var(--project-accent-soft);
+
+  --md-admonition-bg-color: #313244;
+  --md-admonition-fg-color: #cdd6f4;
+  --md-footer-bg-color: #181825;
+  --md-footer-bg-color--dark: #11111b;
+}
+
+[data-md-color-scheme="mocha"] img {
+  max-width: 100%;
+  height: auto;
+}
+
+[data-md-color-scheme="mocha"] a:focus-visible,
+[data-md-color-scheme="mocha"] button:focus-visible {
+  outline: 2px solid var(--project-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

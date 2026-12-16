@@ -6,3 +6,36 @@ site_url = "https://nadll.github.io/dotfiles/"
 docs_dir = "docs"
 site_dir = "site"
 repo_url = "https://github.com/nadll/dotfiles"
+extra_css = ["stylesheets/mocha.css"]
+nav = [
+  { Home = "README.md" },
+  { Shell = [{ zsh = "zsh.md" }, { "Aliases & functions" = "shell.md" }] },
+  { Git = "git.md" },
+  { Terminal = [{ iTerm2 = "iterm2.md" }, { tmux = "tmux.md" }] },
+  { Editors = "editors.md" },
+  { macOS = "macos.md" },
+  { Tools = "tools.md" },
+  { "Claude Code" = "claude-code.md" },
+  { Internals = "internals.md" },
+]
+
+[project.theme]
+language = "en"
+palette = [{ scheme = "mocha", primary = "custom", accent = "custom" }]
+features = [
+  "navigation.tabs",
+  "navigation.sections",
+  "navigation.top",
+  "toc.follow",
+  "search.highlight",
+  "content.code.copy",
+]
+
+[project.theme.icon]
+repo = "fontawesome/brands/github"
+
+[project.markdown_extensions]
+admonition = {}
+pymdownx.details = {}
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
